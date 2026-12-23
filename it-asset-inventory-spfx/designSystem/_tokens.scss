@@ -1,0 +1,105 @@
+// ExampleOrg Sovereign Design System - SPFx SCSS Partial
+// Prefixed with "_" so Heft sass plugin treats this as a partial and does not emit an orphan CSS module.
+
+$cs-navy: #0A2E7A;
+$cs-navy-hover: #072159;
+$cs-navy-deep: #061A44;
+$cs-cobalt: #1246B5;
+$cs-orange: #C44306;
+$cs-orange-hover: #A63804;
+$cs-orange-vivid: #F26513;
+$cs-orange-soft: #FFF2EB;
+
+$cs-alabaster: #F7F6F2;
+$cs-sand: #EFECE4;
+$cs-mist: #F4F6FA;
+$cs-surface: #FFFFFF;
+$cs-obsidian: #14171F;
+$cs-border: #E2DFD7;
+$cs-border-strong: #8C95A4;
+$cs-ink: #141C2B;
+$cs-muted: #4E5A6E;
+$cs-on-dark-muted: #B8C4D9;
+
+$cs-success: #166534;
+$cs-success-bg: #E6F4EC;
+$cs-success-border: #B7E1C7;
+$cs-warning: #854D0E;
+$cs-warning-bg: #FEF5E7;
+$cs-warning-border: #F5D69B;
+$cs-error: #B42318;
+$cs-error-bg: #FEECEB;
+$cs-error-border: #F8B9B4;
+$cs-info: #0B4A99;
+$cs-info-bg: #EBF2FC;
+$cs-info-border: #B9D3F8;
+
+$cs-font-sans: 'Poppins', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+$cs-font-display: 'Poppins', 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+$cs-font-mono: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+
+$cs-max-width: 1440px;
+$cs-bp-tablet: 900px;
+$cs-bp-mobile: 640px;
+
+@mixin cs-theme-vars($mode: 'workbench') {
+  --cs-primary: #{$cs-navy};
+  --cs-primary-hover: #{$cs-navy-hover};
+  --cs-primary-deep: #{$cs-navy-deep};
+  --cs-secondary: #{$cs-cobalt};
+  --cs-accent: #{$cs-orange};
+  --cs-accent-hover: #{$cs-orange-hover};
+  --cs-accent-vivid: #{$cs-orange-vivid};
+  --cs-accent-soft: #{$cs-orange-soft};
+  --cs-bg: #{$cs-alabaster};
+  --cs-bg-warm: #{$cs-sand};
+  --cs-bg-cool: #{$cs-mist};
+  --cs-surface: var(--white, #{$cs-surface});
+  --cs-surface-dark: #{$cs-obsidian};
+  --cs-border: #{$cs-border};
+  --cs-border-strong: #{$cs-border-strong};
+  --cs-text-primary: var(--neutralPrimary, #{$cs-ink});
+  --cs-text-secondary: var(--neutralSecondary, #{$cs-muted});
+  --cs-text-on-primary: #FFFFFF;
+  --cs-text-on-dark-muted: #{$cs-on-dark-muted};
+  --cs-success: #{$cs-success};
+  --cs-success-bg: #{$cs-success-bg};
+  --cs-success-border: #{$cs-success-border};
+  --cs-warning: #{$cs-warning};
+  --cs-warning-bg: #{$cs-warning-bg};
+  --cs-warning-border: #{$cs-warning-border};
+  --cs-error: #{$cs-error};
+  --cs-error-bg: #{$cs-error-bg};
+  --cs-error-border: #{$cs-error-border};
+  --cs-info: #{$cs-info};
+  --cs-info-bg: #{$cs-info-bg};
+  --cs-info-border: #{$cs-info-border};
+  --cs-font-display: #{$cs-font-display};
+  --cs-font-body: #{$cs-font-sans};
+  --cs-font-mono: #{$cs-font-mono};
+  --cs-shadow-sm: 0 1px 2px rgba(10, 46, 122, 0.05), 0 1px 3px rgba(20, 28, 43, 0.04);
+  --cs-shadow-md: 0 8px 24px -4px rgba(10, 46, 122, 0.08), 0 2px 6px -1px rgba(20, 28, 43, 0.04);
+  --cs-shadow-lg: 0 20px 44px -10px rgba(6, 26, 68, 0.16), 0 4px 12px -2px rgba(20, 28, 43, 0.06);
+  --cs-shadow-bezel: 0 0 0 8px rgba(255, 255, 255, 0.14), 0 24px 48px rgba(6, 26, 68, 0.28);
+  --cs-shadow-glow: 0 0 0 3px rgba(196, 67, 6, 0.28);
+
+  @if $mode == 'portal' {
+    --cs-body-size: 1rem;
+    --cs-button-radius: 9999px;
+    --cs-control-radius: 8px;
+    --cs-card-radius: 16px;
+    --cs-hero-radius: 24px;
+    --cs-card-padding: 1.5rem;
+    --cs-control-height: 44px;
+    --cs-table-row-height: 60px;
+  } @else {
+    --cs-body-size: 0.9375rem;
+    --cs-button-radius: 8px;
+    --cs-control-radius: 8px;
+    --cs-card-radius: 12px;
+    --cs-hero-radius: 12px;
+    --cs-card-padding: 1.25rem;
+    --cs-control-height: 40px;
+    --cs-table-row-height: 56px;
+  }
+}

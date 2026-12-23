@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "566655cf-8c27-5959-985b-8243746c8016",
+  "alias": "ItAssetInventoryWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportsFullBleed": true,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "SharePointFullPage"
+  ],
+  "preconfiguredEntries": [
+    {
+      "groupId": "cef83905-9505-5971-813a-34c1212815f3",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "IT Asset Inventory"
+      },
+      "description": {
+        "default": "Governed IT asset register for ExampleOrg Holdings"
+      },
+      "officeFabricIconFontName": "Page",
+      "properties": {
+        "assetsListName": "IT Assets",
+        "auditListName": "IT Asset Audit Log",
+        "reviewListName": "IT Asset Import Review",
+        "referenceListName": "IT Asset Reference Data",
+        "directoryCacheListName": "Offboarding Directory Cache"
+      }
+    }
+  ]
+}

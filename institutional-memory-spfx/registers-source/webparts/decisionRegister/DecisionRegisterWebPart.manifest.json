@@ -1,0 +1,11 @@
+{
+  "$schema":"https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id":"8d8a9728-4150-52b4-af3e-0639b3aad6d5",
+  "alias":"DecisionRegisterWebPart","componentType":"WebPart","version":"1.2.0","manifestVersion":2,
+  "requiresCustomScript":false,"supportedHosts":["SharePointWebPart"],"supportsThemeVariants":true,
+  "preconfiguredEntries":[{
+    "groupId":"b1be3acd-3827-5c4e-aea1-fb220fa6e8b0","group":{"default":"Other"},
+    "title":{"default":"Decision Register"},"description":{"default":"Find decisions, rationale, responsible people and supporting records."},
+    "officeFabricIconFontName":"DocumentSearch","properties":{}
+  }]
+}

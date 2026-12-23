@@ -1,0 +1,33 @@
+name: Verify portfolio samples
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify SPFx source samples
+        run: node --test examples.test.mjs
+      - name: Verify identity lifecycle rules
+        run: python3 -m unittest discover -s m365-automation
+      - name: Generate and parse the Power Automate action fragment
+        run: python3 interim-it-service-desk/closure_window.py | python3 -m json.tool > /dev/null
+      - name: Verify asset reconciliation
+        shell: pwsh
+        run: |
+          $rows = @(./it-asset-management/Compare-AssetInventory.ps1 -Register ./it-asset-management/register.csv -Observed ./it-asset-management/observed.csv)
+          $expected = @{'DEMO-001'='Matched'; 'DEMO-002'='Not observed'; 'DEMO-003'='Unregistered'; 'DEMO-004'='Duplicate'}
+          if ($rows.Count -ne $expected.Count) { throw 'Unexpected reconciliation row count' }
+          foreach ($row in $rows) {
+            if ($row.Status -ne $expected[$row.SerialNumber]) { throw 'Reconciliation result mismatch' }
+          }

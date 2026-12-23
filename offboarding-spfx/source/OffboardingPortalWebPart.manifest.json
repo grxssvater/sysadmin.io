@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "9f981041-2cc2-5470-afb5-6c137054cd8b",
+  "alias": "OffboardingPortalWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "cef83905-9505-5971-813a-34c1212815f3",
+    "group": { "default": "Productivity" },
+    "title": { "default": "Offboarding Centre" },
+    "description": { "default": "Schedule or immediately initiate secure employee offboarding." },
+    "officeFabricIconFontName": "Leave",
+    "properties": { "requestListName": "Offboarding Requests" }
+  }]
+}

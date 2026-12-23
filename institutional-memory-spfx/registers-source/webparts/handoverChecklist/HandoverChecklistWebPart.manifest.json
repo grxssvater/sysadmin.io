@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "50d7bb44-1409-5fe8-a9aa-1ac1530d5799",
+  "alias": "HandoverChecklistWebPart",
+  "componentType": "WebPart",
+  "version": "1.6.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "Handover Checklist Tracker"
+      },
+      "description": {
+        "default": "Manage recorded handovers, documents, sign-offs and completion details."
+      },
+      "officeFabricIconFontName": "TaskManager",
+      "properties": {}
+    }
+  ]
+}

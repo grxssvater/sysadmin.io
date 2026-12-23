@@ -1,0 +1,12 @@
+{
+ "$schema":"https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+ "id":"48d7c0dd-bfe2-5885-a27b-20b60771a46a",
+ "alias":"IntakeSubmissionWebPart",
+ "componentType":"WebPart",
+ "version":"*",
+ "manifestVersion":2,
+ "requiresCustomScript":false,
+ "supportedHosts":["SharePointWebPart"],
+ "supportsThemeVariants":true,
+ "preconfiguredEntries":[{"groupId":"cef83905-9505-5971-813a-34c1212815f3","group":{"default":"Other"},"title":{"default":"Intake Submissions"},"description":{"default":"Upload files and folders to your authorised subsidiary intake."},"officeFabricIconFontName":"Upload","properties":{}}]
+}

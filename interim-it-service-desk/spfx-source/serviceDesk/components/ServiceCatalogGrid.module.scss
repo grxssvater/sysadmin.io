@@ -1,0 +1,186 @@
+.catalogContainer {
+  margin-top: 16px;
+  margin-bottom: 24px;
+}
+
+.searchBarWrapper {
+  margin-bottom: 20px;
+  max-width: 520px;
+}
+
+.searchBox {
+  border-radius: 10px !important;
+  background: #ffffff !important;
+  border: 1.5px solid var(--desk-input-border, #7f95aa) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+
+  &:hover {
+    border-color: var(--desk-brand-orange, #f05a00) !important;
+  }
+  &:focus-within {
+    border-color: var(--desk-brand-blue, #003893) !important;
+    box-shadow: 0 0 0 3px rgba(0, 56, 147, 0.16) !important;
+  }
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+
+  h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--desk-primary, #003893);
+    letter-spacing: -0.01em;
+  }
+
+  .catalogCount {
+    font-size: 13px;
+    color: var(--desk-secondary, #556376);
+    font-weight: 600;
+  }
+}
+
+.catalogGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.catalogCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+  border: 1.5px solid rgba(200, 212, 224, 0.9);
+  border-radius: 14px;
+  padding: 18px 20px;
+  cursor: pointer;
+  text-align: left;
+  outline: none;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 56, 147, 0.04);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  contain: layout style;
+  transition: box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.2s ease,
+              background-color 0.2s ease;
+
+  &:hover {
+    border-color: var(--desk-brand-orange, #f05a00);
+    box-shadow: 0 10px 24px rgba(240, 90, 0, 0.14), 0 2px 6px rgba(0, 56, 147, 0.04);
+    background: #ffffff;
+  }
+
+  &:focus-visible {
+    border-color: var(--desk-brand-blue, #003893);
+    box-shadow: 0 0 0 3px rgba(0, 56, 147, 0.24);
+  }
+
+  &:active {
+    box-shadow: 0 2px 6px rgba(0, 56, 147, 0.06);
+  }
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.iconContainer {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  background: rgba(0, 56, 147, 0.08);
+  color: var(--desk-brand-blue, #003893);
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  .catalogCard:hover & {
+    background: rgba(240, 90, 0, 0.1);
+    color: var(--desk-brand-orange, #f05a00);
+  }
+}
+
+.pilotBadge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 3px 8px;
+  border-radius: 9999px;
+  background: rgba(240, 90, 0, 0.12);
+  color: var(--desk-brand-orange-dark, #c94018);
+  border: 1px solid rgba(240, 90, 0, 0.25);
+}
+
+.cardBody {
+  flex: 1;
+
+  .cardTitle {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--desk-text, #141b24);
+    margin: 0 0 6px;
+    line-height: 1.35;
+  }
+
+  .cardDescription {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--desk-secondary, #556376);
+    margin: 0;
+  }
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(220, 230, 240, 0.6);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--desk-brand-blue, #003893);
+
+  .actionLabel {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: color 0.2s ease;
+  }
+
+  .catalogCard:hover & .actionLabel {
+    color: var(--desk-brand-orange, #f05a00);
+  }
+}
+
+.emptyResults {
+  text-align: center;
+  padding: 32px 16px;
+  background: rgba(248, 250, 253, 0.8);
+  border-radius: 12px;
+  border: 1px dashed #c0d0e0;
+
+  p {
+    margin: 0 0 12px;
+    color: var(--desk-secondary, #556376);
+    font-size: 14px;
+  }
+}

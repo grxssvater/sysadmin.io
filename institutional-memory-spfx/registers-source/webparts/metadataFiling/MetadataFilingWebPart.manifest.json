@@ -1,0 +1,11 @@
+{
+ "$schema":"https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+ "id":"6bb40e7c-e95f-508b-80d3-d0efbc9facca",
+ "alias":"MetadataFilingWebPart","componentType":"WebPart","version":"1.4.2","manifestVersion":2,
+ "requiresCustomScript":false,"supportedHosts":["SharePointWebPart"],"supportsThemeVariants":true,
+ "preconfiguredEntries":[{
+  "groupId":"b1be3acd-3827-5c4e-aea1-fb220fa6e8b0","group":{"default":"Other"},
+  "title":{"default":"Metadata & Filing Register"},"description":{"default":"Review verified intake files, apply metadata and file into your subsidiary library."},
+  "officeFabricIconFontName":"ReviewSolid","properties":{}
+ }]
+}

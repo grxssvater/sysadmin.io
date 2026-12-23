@@ -1,0 +1,15 @@
+.root { color:"[theme:bodyText, default:#242424]"; background:"[theme:bodyBackground, default:#ffffff]"; font-family:"Segoe UI",sans-serif; max-width:1320px; margin:0 auto; padding:28px 24px; * { box-sizing:border-box; } :focus-visible { outline:2px solid "[theme:themePrimary, default:#0078d4]"; outline-offset:3px; } }
+.header { border-bottom:1px solid "[theme:neutralLight, default:#edebe9]"; padding-bottom:20px; margin-bottom:20px; h2 { font-size:28px; margin:5px 0 8px; } p { color:"[theme:bodySubtext, default:#605e5c]"; max-width:720px; line-height:1.5; margin:0; } }
+.eyebrow { color:"[theme:themePrimary, default:#0078d4]"; text-transform:uppercase; letter-spacing:1px; font-weight:600; font-size:12px; }
+.toolbar { display:flex; gap:12px; align-items:end; flex-wrap:wrap; margin:20px 0; > :first-child { flex:1 1 280px; max-width:560px; } > :nth-child(2) { width:210px; } }
+.count { color:"[theme:bodySubtext, default:#605e5c]"; font-size:13px; margin:18px 0 10px; }
+.secondary { color:"[theme:bodySubtext, default:#605e5c]"; font-size:12px; margin-top:4px; }
+.mode { display:inline-block; border:1px solid "[theme:neutralLight, default:#edebe9]"; border-radius:3px; padding:4px 8px; }
+.cards { display:none; }
+.card { border-top:1px solid "[theme:neutralLight, default:#edebe9]"; padding:15px 0; h3 { margin:0 0 8px; } dl { display:grid; grid-template-columns:90px 1fr; gap:6px; } dd { margin:0; overflow-wrap:anywhere; } }
+.empty { border-top:1px solid "[theme:neutralLight, default:#edebe9]"; text-align:center; padding:48px 20px; }
+.panel { padding:10px 0 24px; h3 { font-size:16px; margin:22px 0 12px; } dl { display:grid; grid-template-columns:125px minmax(0,1fr); gap:10px; line-height:1.5; } dt { color:"[theme:bodySubtext, default:#605e5c]"; } dd { margin:0; overflow-wrap:anywhere; } }
+.review { border:1px solid "[theme:neutralLight, default:#edebe9]"; padding:14px; margin:20px 0; line-height:1.5; }
+.actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+.history { list-style:none; padding:0; li { padding:7px 0; border-bottom:1px solid "[theme:neutralLight, default:#edebe9]"; } }
+@media(max-width:760px) { .root { padding:20px 12px; } .table { display:none; } .cards { display:block; } .toolbar > :nth-child(2) { flex:1 1 180px; } }

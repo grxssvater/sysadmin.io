@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "5512d0dd-6609-5b7c-a9b4-1c7744c8b686",
+  "alias": "SiteAccessRegisterWebPart",
+  "componentType": "WebPart",
+  "version": "1.5.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "Site Access Control Register"
+      },
+      "description": {
+        "default": "Find recorded site access, subsidiary roles, groups and audit history."
+      },
+      "officeFabricIconFontName": "Permissions",
+      "properties": {}
+    }
+  ]
+}

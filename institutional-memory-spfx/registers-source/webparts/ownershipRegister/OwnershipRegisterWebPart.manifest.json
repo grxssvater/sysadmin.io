@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "1546773f-3b21-50d3-9b82-01be8908a715",
+  "alias": "OwnershipRegisterWebPart",
+  "componentType": "WebPart",
+  "version": "1.6.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "Ownership Register"
+      },
+      "description": {
+        "default": "Manage recorded owners, backups and responsibilities."
+      },
+      "officeFabricIconFontName": "People",
+      "properties": {}
+    }
+  ]
+}

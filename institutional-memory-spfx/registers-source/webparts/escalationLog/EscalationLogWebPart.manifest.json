@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "7880e098-2c1e-579b-a083-5dd72f44db63",
+  "alias": "EscalationLogWebPart",
+  "componentType": "WebPart",
+  "version": "1.7.1",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "Escalation Log"
+      },
+      "description": {
+        "default": "Track issues, owners, due dates and recorded outcomes."
+      },
+      "officeFabricIconFontName": "People",
+      "properties": {}
+    }
+  ]
+}

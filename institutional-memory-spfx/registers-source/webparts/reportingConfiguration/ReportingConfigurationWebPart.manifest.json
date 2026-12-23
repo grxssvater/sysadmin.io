@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "3e509d74-db66-5685-a56d-06fbf4e0ca71",
+  "alias": "ReportingConfigurationWebPart",
+  "componentType": "WebPart",
+  "version": "1.8.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+    "group": {"default":"Other"},
+    "title": {"default":"Reporting Configuration"},
+    "description": {"default":"Review subsidiary reporting routes and update approved recipients and modes."},
+    "officeFabricIconFontName": "Settings",
+    "properties": {}
+  }]
+}

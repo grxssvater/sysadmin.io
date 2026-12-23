@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "b7ea4626-60dd-52bc-8563-62158cd9605b",
+  "alias": "ComplianceAdoptionWebPart",
+  "componentType": "WebPart",
+  "version": "1.7.1",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "Compliance / Adoption Tracker"
+      },
+      "description": {
+        "default": "Track document readiness and adoption by reporting period."
+      },
+      "officeFabricIconFontName": "People",
+      "properties": {}
+    }
+  ]
+}

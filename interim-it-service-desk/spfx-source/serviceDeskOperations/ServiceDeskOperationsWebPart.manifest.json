@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "987815d2-dff3-5690-8eff-fb8663fb9867",
+  "alias": "ServiceDeskOperationsWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "cef83905-9505-5971-813a-34c1212815f3",
+      "group": {
+        "default": "Advanced"
+      },
+      "title": {
+        "default": "ExampleOrg IT Operations & Governance"
+      },
+      "description": {
+        "default": "ExampleOrg service desk back office, multi-team queues, metrics and governance"
+      },
+      "officeFabricIconFontName": "Admin",
+      "properties": {
+        "description": "IT Operations & Governance"
+      }
+    }
+  ]
+}

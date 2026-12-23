@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "c9365a96-7f4a-5d5a-92b1-984180bdf3c1",
+  "alias": "ServiceDeskPermissionsWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "cef83905-9505-5971-813a-34c1212815f3",
+    "group": { "default": "Advanced" },
+    "title": { "default": "ExampleOrg Service Desk Permissions" },
+    "description": { "default": "Configure requester, agent, queue administrator and governance access." },
+    "officeFabricIconFontName": "Permissions",
+    "properties": {}
+  }]
+}

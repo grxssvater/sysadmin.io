@@ -1,0 +1,6 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "e94f874f-9014-5379-8d16-35ed2e44e6c9", "alias": "InstitutionalMemoryDashboardWebPart", "componentType": "WebPart", "version": "1.0.0", "manifestVersion": 2,
+  "requiresCustomScript": false, "supportedHosts": ["SharePointWebPart"],
+  "preconfiguredEntries": [{ "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0", "group": { "default": "Other" }, "title": { "default": "Institutional Memory Dashboard" }, "description": { "default": "Governance view of subsidiary upload activity." }, "officeFabricIconFontName": "AnalyticsReport", "properties": { "configurationListTitle": "Institutional Memory Reporting Configuration" } }]
+}

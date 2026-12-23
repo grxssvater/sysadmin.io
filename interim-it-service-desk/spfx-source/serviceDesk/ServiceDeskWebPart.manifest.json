@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "d15d5c36-7173-58f3-ab40-46d8c783d5ea",
+  "alias": "ServiceDeskWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "cef83905-9505-5971-813a-34c1212815f3",
+      "group": {
+        "default": "Advanced"
+      },
+      "title": {
+        "default": "ExampleOrg IT Service Desk"
+      },
+      "description": {
+        "default": "ExampleOrg interim IT service desk"
+      },
+      "officeFabricIconFontName": "Page",
+      "properties": {
+        "description": "IT Service Desk"
+      }
+    }
+  ]
+}

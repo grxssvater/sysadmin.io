@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "c4206ee4-d16e-5aea-ac90-cea3bc17d527",
+  "alias": "ProcessInventoryWebPart",
+  "componentType": "WebPart",
+  "version": "1.0.2",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "Process Inventory"
+      },
+      "description": {
+        "default": "Find, maintain, and review Institutional Memory processes."
+      },
+      "officeFabricIconFontName": "WorkItem",
+      "properties": {}
+    }
+  ]
+}

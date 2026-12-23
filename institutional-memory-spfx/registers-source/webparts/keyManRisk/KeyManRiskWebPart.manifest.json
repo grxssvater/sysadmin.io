@@ -1,0 +1,19 @@
+{
+  "$schema":"https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id":"75269198-3c34-514a-92d7-a411a70b6609",
+  "alias":"KeyManRiskWebPart",
+  "componentType":"WebPart",
+  "version":"1.1.0",
+  "manifestVersion":2,
+  "requiresCustomScript":false,
+  "supportedHosts":["SharePointWebPart"],
+  "supportsThemeVariants":true,
+  "preconfiguredEntries":[{
+    "groupId":"b1be3acd-3827-5c4e-aea1-fb220fa6e8b0",
+    "group":{"default":"Other"},
+    "title":{"default":"Key-Man Risk Register"},
+    "description":{"default":"Maintain critical dependencies, backup owners and mitigation plans."},
+    "officeFabricIconFontName":"Shield",
+    "properties":{}
+  }]
+}
