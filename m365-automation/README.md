@@ -7,3 +7,5 @@ The source also includes country code normalization, Microsoft 365 product names
 From the repository root, run `python3 -m unittest discover -s m365-automation`.
 
 The [administration toolkit](admin-toolkit/) includes read-only export commands for Identity, Exchange, SharePoint, and Teams. The `power-automate/` scripts generate fictional Microsoft 365 request and offboarding notification definitions as JSON.
+
+The [offline operations lab](operations-lab/) illustrates preflight checks with 66 fictional scenarios. The administration toolkit also includes a read-only Intune policy assignment check and a reusable Microsoft 365 SKU classification helper.

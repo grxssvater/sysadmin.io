@@ -1,0 +1,662 @@
+[
+  {
+    "id": "OP-001",
+    "operation": "booking-preview",
+    "resource": "DEMO-001",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "room_available": true
+    }
+  },
+  {
+    "id": "OP-002",
+    "operation": "booking-preview",
+    "resource": "DEMO-002",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "room_available": true
+    }
+  },
+  {
+    "id": "OP-003",
+    "operation": "message-cleanup-preview",
+    "resource": "DEMO-003",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "filter_preview_reviewed": true
+    }
+  },
+  {
+    "id": "OP-004",
+    "operation": "message-cleanup-preview",
+    "resource": "DEMO-004",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "filter_preview_reviewed": false
+    }
+  },
+  {
+    "id": "OP-005",
+    "operation": "archive-preview",
+    "resource": "DEMO-005",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "account_disabled": true
+    }
+  },
+  {
+    "id": "OP-006",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-006",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-007",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-007",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-008",
+    "operation": "account-retirement-preview",
+    "resource": "DEMO-008",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "retention_check_passed": false
+    }
+  },
+  {
+    "id": "OP-009",
+    "operation": "archive-preview",
+    "resource": "DEMO-009",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "account_disabled": true
+    }
+  },
+  {
+    "id": "OP-010",
+    "operation": "archive-preview",
+    "resource": "DEMO-010",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "account_disabled": true
+    }
+  },
+  {
+    "id": "OP-011",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-011",
+    "checks": {
+      "target_confirmed": false,
+      "scope_approved": true,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-012",
+    "operation": "guest-invite-preview",
+    "resource": "DEMO-012",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "sponsor_confirmed": false
+    }
+  },
+  {
+    "id": "OP-013",
+    "operation": "guest-invite-preview",
+    "resource": "DEMO-013",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "sponsor_confirmed": true
+    }
+  },
+  {
+    "id": "OP-014",
+    "operation": "domain-migration-preview",
+    "resource": "DEMO-014",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-015",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-015",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-016",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-016",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": false
+    }
+  },
+  {
+    "id": "OP-017",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-017",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-018",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-018",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-019",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-019",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-020",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-020",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": false
+    }
+  },
+  {
+    "id": "OP-021",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-021",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-022",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-022",
+    "checks": {
+      "target_confirmed": false,
+      "scope_approved": true,
+      "handoff_reviewed": true
+    }
+  },
+  {
+    "id": "OP-023",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-023",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-024",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-024",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": false
+    }
+  },
+  {
+    "id": "OP-025",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-025",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-026",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-026",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-027",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-027",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-028",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-028",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "alias_available": false
+    }
+  },
+  {
+    "id": "OP-029",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-029",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-030",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-030",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-031",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-031",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-032",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-032",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": false
+    }
+  },
+  {
+    "id": "OP-033",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-033",
+    "checks": {
+      "target_confirmed": false,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-034",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-034",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-035",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-035",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-036",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-036",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": false
+    }
+  },
+  {
+    "id": "OP-037",
+    "operation": "onboarding-preview",
+    "resource": "DEMO-037",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "alias_available": true
+    }
+  },
+  {
+    "id": "OP-038",
+    "operation": "sso-preview",
+    "resource": "DEMO-038",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "redirect_uri_approved": true
+    }
+  },
+  {
+    "id": "OP-039",
+    "operation": "sso-preview",
+    "resource": "DEMO-039",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "redirect_uri_approved": true
+    }
+  },
+  {
+    "id": "OP-040",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-040",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "identity_verified": false
+    }
+  },
+  {
+    "id": "OP-041",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-041",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "identity_verified": true
+    }
+  },
+  {
+    "id": "OP-042",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-042",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "identity_verified": true
+    }
+  },
+  {
+    "id": "OP-043",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-043",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "identity_verified": true
+    }
+  },
+  {
+    "id": "OP-044",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-044",
+    "checks": {
+      "target_confirmed": false,
+      "scope_approved": true,
+      "identity_verified": false
+    }
+  },
+  {
+    "id": "OP-045",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-045",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "identity_verified": true
+    }
+  },
+  {
+    "id": "OP-046",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-046",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "identity_verified": true
+    }
+  },
+  {
+    "id": "OP-047",
+    "operation": "authentication-recovery-preview",
+    "resource": "DEMO-047",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "identity_verified": true
+    }
+  },
+  {
+    "id": "OP-048",
+    "operation": "guest-access-review",
+    "resource": "DEMO-048",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "sponsor_confirmed": false
+    }
+  },
+  {
+    "id": "OP-049",
+    "operation": "app-owner-review",
+    "resource": "DEMO-049",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "another_owner_remains": true
+    }
+  },
+  {
+    "id": "OP-050",
+    "operation": "environment-separation-preview",
+    "resource": "DEMO-050",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "environment_configuration_separated": true
+    }
+  },
+  {
+    "id": "OP-051",
+    "operation": "license-change-preview",
+    "resource": "DEMO-051",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "license_available": true
+    }
+  },
+  {
+    "id": "OP-052",
+    "operation": "offboarding-preview",
+    "resource": "DEMO-052",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "handoff_reviewed": false
+    }
+  },
+  {
+    "id": "OP-053",
+    "operation": "site-access-review",
+    "resource": "DEMO-053",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "least_privilege_confirmed": true
+    }
+  },
+  {
+    "id": "OP-054",
+    "operation": "staff-profile-preview",
+    "resource": "DEMO-054",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "profile_attributes_validated": true
+    }
+  },
+  {
+    "id": "OP-055",
+    "operation": "staff-profile-preview",
+    "resource": "DEMO-055",
+    "checks": {
+      "target_confirmed": false,
+      "scope_approved": true,
+      "profile_attributes_validated": true
+    }
+  },
+  {
+    "id": "OP-056",
+    "operation": "staff-profile-preview",
+    "resource": "DEMO-056",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "profile_attributes_validated": false
+    }
+  },
+  {
+    "id": "OP-057",
+    "operation": "staff-profile-preview",
+    "resource": "DEMO-057",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "profile_attributes_validated": true
+    }
+  },
+  {
+    "id": "OP-058",
+    "operation": "site-access-review",
+    "resource": "DEMO-058",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "least_privilege_confirmed": true
+    }
+  },
+  {
+    "id": "OP-059",
+    "operation": "site-setup-preview",
+    "resource": "DEMO-059",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "site_owner_confirmed": true
+    }
+  },
+  {
+    "id": "OP-060",
+    "operation": "site-setup-preview",
+    "resource": "DEMO-060",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "site_owner_confirmed": false
+    }
+  },
+  {
+    "id": "OP-061",
+    "operation": "site-setup-preview",
+    "resource": "DEMO-061",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "site_owner_confirmed": true
+    }
+  },
+  {
+    "id": "OP-062",
+    "operation": "site-setup-preview",
+    "resource": "DEMO-062",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "site_owner_confirmed": true
+    }
+  },
+  {
+    "id": "OP-063",
+    "operation": "site-access-review",
+    "resource": "DEMO-063",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": false,
+      "least_privilege_confirmed": true
+    }
+  },
+  {
+    "id": "OP-064",
+    "operation": "site-setup-preview",
+    "resource": "DEMO-064",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "site_owner_confirmed": false
+    }
+  },
+  {
+    "id": "OP-065",
+    "operation": "site-setup-preview",
+    "resource": "DEMO-065",
+    "checks": {
+      "target_confirmed": true,
+      "scope_approved": true,
+      "site_owner_confirmed": true
+    }
+  },
+  {
+    "id": "OP-066",
+    "operation": "service-contract-preview",
+    "resource": "DEMO-066",
+    "checks": {
+      "target_confirmed": false,
+      "scope_approved": true,
+      "payload_validated": true
+    }
+  }
+]
